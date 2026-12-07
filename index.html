@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bella Forma Studio — beleza, estilo e autoestima em cada detalhe. Unhas, cosméticos, maquiagem e acessórios femininos.">
+  <meta name="theme-color" content="#f7f4f0">
+  <title>Bella Forma Studio | Beleza em cada detalhe</title>
+  <style>
+    :root{--ink:#242321;--muted:#77736e;--paper:#fbfaf8;--sand:#eee9e2;--accent:#b59b83;--white:#fff;--line:#e8e2da}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .top{padding:15px 0;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-align:center;color:var(--muted)}
+    header{display:flex;align-items:center;justify-content:space-between;padding:24px 0}.brand{font-family:Georgia,serif;font-size:27px;letter-spacing:.035em}.brand small{display:block;font:9px Arial,sans-serif;letter-spacing:.42em;text-align:center;margin-top:3px}.nav{display:flex;gap:27px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:570px;background:#f0ece6}.hero-copy{padding:85px clamp(30px,7vw,100px);display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}h1,h2,h3,p{margin-top:0}h1{font:clamp(43px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:22px 0}.hero-copy p{max-width:420px;color:#68635d;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}.btn.dark{background:var(--ink);color:white}.btn:hover{transform:translateY(-2px);opacity:.85}.hero-art{min-height:480px;position:relative;overflow:hidden;background:linear-gradient(145deg,#d8cec2,#f4f0ea 55%,#c6b5a4)}.hero-art:before{content:"";position:absolute;width:58%;height:78%;left:20%;top:12%;border-radius:48% 48% 8px 8px;background:linear-gradient(150deg,#f9f6f1,#c9b8a7);box-shadow:25px 25px 60px #8e7d6b55}.hero-art:after{content:"BELLEZA\A EM CADA\A DETALHE";white-space:pre;position:absolute;right:8%;bottom:9%;font:clamp(20px,3vw,34px)/1.18 Georgia,serif;letter-spacing:.08em;color:#554b43;text-align:right}
+    section{padding:86px 0}.section-head{text-align:center;max-width:620px;margin:0 auto 42px}.section-head h2{font:clamp(32px,4vw,45px) Georgia,serif;font-weight:400;margin:12px 0}.section-head p{font-size:14px;color:var(--muted)}
+    .intro{max-width:790px;margin:auto;text-align:center;font:clamp(19px,2.2vw,25px)/1.7 Georgia,serif;color:#514b45}.intro em{color:#9d8068;font-style:normal}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.tile{background:var(--sand);min-height:260px;padding:28px 22px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}.tile:before{content:"";position:absolute;width:150px;height:190px;border-radius:100px 100px 12px 12px;background:linear-gradient(150deg,#fff9f1aa,#b9a38d88);top:20px;right:18px;transform:rotate(12deg)}.tile:nth-child(2):before{border-radius:50%;width:170px;height:170px}.tile:nth-child(3):before{width:130px;height:170px;transform:rotate(-15deg)}.tile:nth-child(4):before{width:170px;height:130px;border-radius:50%;top:45px}.tile span,.tile h3{position:relative}.tile span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#6d6258}.tile h3{font:26px Georgia,serif;font-weight:400;margin:7px 0 0}
+    .statement{background:#eee9e2;text-align:center}.statement blockquote{max-width:760px;margin:0 auto;font:clamp(25px,3vw,38px)/1.45 Georgia,serif}.statement p{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin:28px 0 0}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.contact h2{font:clamp(34px,4vw,48px) Georgia,serif;font-weight:400}.contact p{color:var(--muted);max-width:440px}.contact-links{display:flex;flex-direction:column;gap:14px}.contact-links a{border-bottom:1px solid var(--line);padding:16px 0;font-size:14px}.contact-links strong{font-weight:500}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){header{align-items:flex-start;gap:20px;flex-direction:column}.nav{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr}.hero-art{min-height:330px}.hero-copy{padding:65px 30px}.grid{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr;gap:20px}section{padding:65px 0}}
+    @media(max-width:460px){.wrap{width:min(100% - 30px,1160px)}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{min-height:205px;padding:17px 14px}.tile h3{font-size:21px}.nav{font-size:10px;gap:12px}.brand{font-size:24px}}
+  </style>
+</head>
+<body>
+  <div class="top">Beleza • estilo • autoestima</div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#inicio">Bella Forma<small>STUDIO</small></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Nossa essência</a><a href="#categorias">Categorias</a><a href="#contato">Contato</a>
+      </nav>
+    </header>
+  </div>
+  <main>
+    <section class="hero" id="inicio" style="padding:0">
+      <div class="hero-copy">
+        <div class="eyebrow">Sua beleza, sua essência</div>
+        <h1>Beleza e estilo em cada detalhe.</h1>
+        <p>Um espaço pensado para inspirar seu autocuidado, valorizar sua individualidade e acompanhar você em todos os momentos.</p>
+        <div class="actions"><a class="btn dark" href="https://wa.me/5542988075941?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Bella%20Forma%20Studio." target="_blank" rel="noopener">Fale com a gente</a><a class="btn" href="#categorias">Conheça a Bella</a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Composição abstrata em tons neutros, com estética minimalista"></div>
+    </section>
+    <section id="sobre">
+      <div class="section-head"><div class="eyebrow">Nossa essência</div><h2>Mais do que beleza, uma experiência.</h2></div>
+      <p class="intro">A Bella Forma Studio nasceu do desejo de criar uma marca que valoriza a beleza, a autoestima e a individualidade feminina. Nossa missão é proporcionar uma experiência completa, reunindo <em>beleza, autocuidado, estilo e praticidade</em> em um só lugar. Acreditamos que cada mulher merece se sentir bonita, confiante e especial em todos os momentos. Por isso, buscamos oferecer serviços e produtos selecionados com carinho, qualidade e atenção aos detalhes. Mais do que uma marca, queremos construir uma experiência de beleza e estilo que acompanhe nossas clientes em cada fase, valorizando sua essência e individualidade. Nosso propósito é unir elegância, autenticidade e dedicação, tornando cada momento de autocuidado uma oportunidade de realçar a beleza, fortalecer a autoestima e despertar ainda mais confiança.</p>
+    </section>
+    <section id="categorias" style="background:#f3f0eb">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Explore</div><h2>Um universo de beleza e estilo</h2><p>Descubra nossas categorias e fale com a gente para consultar opções, disponibilidade e agendamentos.</p></div>
+        <div class="grid">
+          <article class="tile"><span>01 / Cuidados</span><h3>Unhas</h3></article>
+          <article class="tile"><span>02 / Beleza</span><h3>Cosméticos</h3></article>
+          <article class="tile"><span>03 / Expressão</span><h3>Maquiagem</h3></article>
+          <article class="tile"><span>04 / Estilo</span><h3>Acessórios femininos</h3></article>
+        </div>
+      </div>
+    </section>
+    <section class="statement"><div class="wrap"><blockquote>“Cada detalhe é uma oportunidade de celebrar sua beleza, sua autenticidade e a mulher que você é.”</blockquote><p>Bella Forma Studio</p></div></section>
+    <section id="contato">
+      <div class="wrap contact">
+        <div><div class="eyebrow">Vamos conversar?</div><h2>Seu próximo momento de autocuidado começa aqui.</h2><p>Entre em contato para saber mais sobre nossos serviços e produtos. Será um prazer atender você.</p><a class="btn dark" href="https://wa.me/5542988075941?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20a%20Bella%20Forma%20Studio." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+        <div class="contact-links"><a href="https://wa.me/5542988075941" target="_blank" rel="noopener"><strong>WhatsApp</strong><br> (42) 98807-5941</a><a href="https://www.instagram.com/by_bellaforma/" target="_blank" rel="noopener"><strong>Instagram</strong><br>@by_bellaforma</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year">2026</span> Bella Forma Studio. Todos os direitos reservados.</span><span>Beleza, estilo e autoestima em cada detalhe.</span></div></footer>
+</body>
+</html>
